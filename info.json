@@ -1,0 +1,9 @@
+{
+  "name": "WorkerRobotsBatteryResearch",
+  "version": "0.0.0",
+  "title": "Worker Robots Battery research",
+  "author": "Stargateur",
+  "factorio_version": "2.0",
+  "dependencies": ["base >= 2.0.0"],
+  "description": "Adds tech that upgrades bot battery capacity."
+}
